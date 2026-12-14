@@ -2,8 +2,14 @@
 
 # dependencies
 /node_modules
-/.pnp
-.pnp.js
+.pnp.*
+
+# yarn 4: ignore generated state, keep anything checked in deliberately
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
 # testing
 /coverage
